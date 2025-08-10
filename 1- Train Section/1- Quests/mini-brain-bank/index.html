@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Brain Bank</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="bg-deco"></div>
+
+    <header class="main-div">
+      <h1>Welcome to Brain Bank</h1>
+      <p>~ extra compact version ~</p>
+    </header>
+
+    <section class="input-area">
+      <input type="text" placeholder="Add your idea" id="idea-input" />
+      <input type="text" placeholder="Add your description" id="desc-input" />
+      <button id="user-button" aria-label="Add idea">Add</button>
+      <p class="hint">Tip: press <kbd>Enter</kbd> to add</p>
+    </section>
+
+    <section class="ul-area">
+      <ul id="user-ul" aria-live="polite"></ul>
+      <button class="clear-btn" id="clear-all" title="Clear all ideas">
+        Clear all
+      </button>
+    </section>
+
+    <script src="index.js"></script>
+  </body>
+</html>
